@@ -18,7 +18,7 @@ type Keyring struct {
 	name   string
 	client Client
 
-	mu       sync.Mutex // protectes the fields below
+	mu       sync.Mutex // protects the fields below
 	versions map[api.SecretVersion]*api.SecretValue
 	active   api.SecretVersion
 }

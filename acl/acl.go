@@ -32,8 +32,8 @@ const (
 	// been set.
 	ActionCreateVersion = Action("create-version")
 
-	// ActionActivate ("activate" in the API) denotes permission to set one one
-	// of of the available versions of a secret as the active one.
+	// ActionActivate ("activate" in the API) denotes permission to set one
+	// of the available versions of a secret as the active one.
 	ActionActivate = Action("activate")
 
 	// ActionDelete ("delete" in the API) denotes permission to delete secret
